@@ -44,7 +44,7 @@ export const Navbar = () => {
           <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer">
             <Code2 className="w-8 h-8 text-primary-600 dark:text-primary-400" />
             <span className="font-bold text-xl tracking-tight text-slate-800 dark:text-white">
-              Chandan<span className="text-primary-600 dark:text-primary-400">.</span>
+              Pankaj<span className="text-primary-600 dark:text-primary-400">.</span>
             </span>
           </div>
 

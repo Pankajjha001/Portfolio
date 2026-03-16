@@ -23,10 +23,10 @@ export const Skills = () => {
   };
 
   const categories = [
-    { title: "Frontend", skills: userData.skills.frontend, color: "from-blue-400 to-indigo-500" },
-    { title: "Backend", skills: userData.skills.backend, color: "from-green-400 to-emerald-500" },
     { title: "Languages", skills: userData.skills.languages, color: "from-orange-400 to-red-500" },
-    { title: "Tools & Deploy", skills: userData.skills.tools, color: "from-purple-400 to-pink-500" }
+    { title: "Frameworks", skills: userData.skills.frameworks, color: "from-blue-400 to-indigo-500" },
+    { title: "Tools & Platforms", skills: userData.skills.tools, color: "from-purple-400 to-pink-500" },
+    { title: "Soft Skills", skills: userData.skills.softSkills, color: "from-green-400 to-emerald-500" }
   ];
 
   return (

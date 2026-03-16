@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion';
-import { GraduationCap, Award, BookOpen, ExternalLink } from 'lucide-react';
+import { GraduationCap, Award, BookOpen, ExternalLink, Trophy } from 'lucide-react';
 import { userData } from '../data';
 import { useState } from 'react';
 
@@ -93,6 +93,32 @@ export const Experience = () => {
                   <h4 className="text-slate-600 dark:text-slate-300 font-medium text-sm mb-3">{train.institution}</h4>
                   <p className="text-slate-500 dark:text-slate-400 text-sm">
                     {train.details}
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+
+          {/* Achievements */}
+          {userData.achievements?.map((ach, idx) => (
+            <motion.div 
+              key={`ach-${idx}`}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ delay: 0.1, duration: 0.5 }}
+              className="relative flex flex-col md:flex-row items-start md:items-center w-full"
+            >
+              <div className="absolute left-[7px] md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-yellow-500 ring-4 ring-white dark:ring-dark-bg z-10 mt-6 md:mt-0"></div>
+              
+              <div className={`ml-8 md:ml-0 md:w-[calc(50%-2rem)] w-[calc(100%-2rem)] ${idx % 2 === 0 ? 'md:mr-auto md:text-right' : 'md:ml-auto'}`}>
+                <div className="glass-card p-6 bg-slate-50 dark:bg-dark-card hover:shadow-lg transition-shadow">
+                  <div className={`flex items-center gap-3 mb-2 text-yellow-600 dark:text-yellow-400 ${idx % 2 === 0 ? 'md:justify-end' : ''}`}>
+                    <Trophy className="w-5 h-5 shrink-0" />
+                    <span className="font-semibold text-sm">{ach.title}</span>
+                  </div>
+                  <p className="text-slate-500 dark:text-slate-400 text-sm">
+                    {ach.details}
                   </p>
                 </div>
               </div>

@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Github, Linkedin, Mail, ArrowRight } from 'lucide-react';
 import { Link } from 'react-scroll';
 import { userData } from '../data';
-import profileImg from '../assets/profile.png';
+import profileImage from '../img/profile_image.jpeg';
 
 export const Hero = () => {
   return (
@@ -101,7 +101,7 @@ export const Hero = () => {
 
           </motion.div>
 
-          {/* Image Content – Original Design */}
+          {/* Image Content – Modern, Responsive Card */}
           <motion.div 
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -121,7 +121,7 @@ export const Hero = () => {
                 <div className="glass-card p-4 rounded-[1.75rem] bg-white dark:bg-dark-card overflow-hidden">
                   <div className="aspect-square sm:aspect-[4/5] rounded-[1.5rem] overflow-hidden bg-slate-100 dark:bg-slate-800">
                     <img 
-                      src={userData.profileImage || profileImg} 
+                      src={profileImage} 
                       alt={userData.name} 
                       className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700" 
                     />

@@ -13,7 +13,7 @@ export const Footer = () => {
           <div className="flex items-center gap-2 mb-4 md:mb-0">
             <Code2 className="w-8 h-8 text-primary-600 dark:text-primary-400" />
             <span className="font-bold text-xl tracking-tight text-slate-800 dark:text-white">
-              Chandan<span className="text-primary-600 dark:text-primary-400">.</span>
+              Pankaj<span className="text-primary-600 dark:text-primary-400">.</span>
             </span>
           </div>
 

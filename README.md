@@ -1,6 +1,6 @@
-# Chandan Kumar — Portfolio
+# Pankaj Kumar — Portfolio
 
-This repository contains the source for Chandan Kumar's personal portfolio website built with React, Vite, TypeScript and Tailwind CSS.
+This repository contains the source for Pankaj Kumar's personal portfolio website built with React, Vite, TypeScript and Tailwind CSS.
 
 Contents
 - `src/` — React app source

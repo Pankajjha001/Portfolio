@@ -65,7 +65,7 @@ export const Resume = () => {
             </div>
 
             <h3 className="text-xl font-bold text-slate-800 dark:text-white mb-2">
-              Chandan Kumar
+              Pankaj Kumar
             </h3>
             <p className="text-sm text-slate-500 dark:text-slate-400 mb-8">
               Full Stack Web Developer • Resume / CV
@@ -88,7 +88,7 @@ export const Resume = () => {
               {image && (
                 <a
                   href={image}
-                  download="Chandan_Kumar_CV.png"
+                  download="Pankaj_Kumar_CV.png"
                   className="group flex items-center justify-center gap-3 px-8 py-3.5 rounded-full bg-gradient-to-r from-primary-600 to-purple-500 text-white font-medium hover:shadow-lg hover:shadow-primary-500/25 transition-all w-full sm:w-auto"
                 >
                   <Download className="w-5 h-5 group-hover:translate-y-0.5 transition-transform" />
